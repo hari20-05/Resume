@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haritha Ganeson - Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      margin: 0;
+      padding: 20px;
+    }
+      body {
+        font-family: Arial, sans-serif;
+        background: #ffffff;
+        color: #000000;
+        margin: 0;
+        padding: 12px;
+        font-size: 13px;
+        line-height: 1.4;
+      }
+    .resume {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 30px;
+    }
+      .resume {
+        max-width: 900px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 18px;
+      }
+    h1 {
+      text-align: center;
+      color: #000000;
+      font-size: 32px;
+      margin: 0 0 5px 0;
+    }
+      h1 {
+        text-align: center;
+        color: #000000;
+        font-size: 24px;
+        margin: 0 0 6px 0;
+        font-weight: 700;
+      }
+    h2 {
+      color: #000000;
+      border-bottom: 2px solid #222222;
+      padding-bottom: 6px;
+      margin-top: 20px;
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+      h2 {
+        color: #000000;
+        border-bottom: 1px solid #222222;
+        padding-bottom: 6px;
+        margin-top: 12px;
+        margin-bottom: 8px;
+        font-size: 16px;
+        font-weight: 600;
+      }
+    h3 {
+      color: #000000;
+      font-size: 14px;
+      margin: 12px 0 6px 0;
+    }
+      h3 {
+        color: #000000;
+        font-size: 13px;
+        margin: 8px 0 6px 0;
+        font-weight: 600;
+      }
+    .center {
+      text-align: center;
+    }
+    .subtitle {
+      text-align: center;
+      color: #444444;
+      font-weight: bold;
+      margin-bottom: 3px;
+    }
+      .subtitle {
+        text-align: center;
+        color: #444444;
+        font-weight: 600;
+        margin-bottom: 4px;
+        font-size: 13px;
+      }
+    .contact-info {
+      text-align: center;
+      margin-bottom: 15px;
+      font-size: 14px;
+      color: #333333;
+    }
+      .contact-info {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 13px;
+        color: #333333;
+      }
+    .contact-info a {
+      color: #000000;
+      text-decoration: none;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #dddddd;
+      margin: 15px 0;
+    }
+      hr {
+        border: none;
+        border-top: 1px solid #dddddd;
+        margin: 12px 0;
+      }
+    ul {
+      margin: 8px 0;
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+      ul {
+        margin: 6px 0;
+        padding-left: 14px;
+        line-height: 1.45;
+      }
+    ul li {
+      margin-bottom: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+    }
+    table th {
+      background-color: #000000;
+      color: #ffffff;
+      padding: 8px;
+      text-align: left;
+    }
+    table td {
+      padding: 8px;
+      border: 1px solid #e6e6e6;
+      color: #000000;
+    }
+      table th {
+        background-color: #000000;
+        color: #ffffff;
+        padding: 6px;
+        text-align: left;
+        font-size: 13px;
+      }
+      table td {
+        padding: 6px;
+        border: 1px solid #e6e6e6;
+        color: #000000;
+        font-size: 13px;
+      }
+    table tr:nth-child(even) {
+      background-color: #f7f7f7;
+    }
+    table tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+    .bold-label {
+      color: #000000;
+      font-weight: bold;
+    }
+    .score {
+      color: #000000;
+      font-weight: normal;
+    }
+    .profile-section {
+      display: table;
+      width: 100%;
+      margin: 10px 0;
+    }
+      .profile-section {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        width: 100%;
+        margin: 8px 0;
+      }
+    .profile-photo {
+      display: table-cell;
+      width: 20%;
+      vertical-align: top;
+      padding-right: 15px;
+    }
+      .profile-photo {
+        flex: 0 0 120px;
+        width: 120px;
+        padding-right: 8px;
+      }
+    .profile-text {
+      display: table-cell;
+      vertical-align: top;
+    }
+      .profile-text {
+        flex: 1 1 auto;
+      }
+    .profile-photo img {
+      width: 140px;
+      height: auto;
+      border-radius: 5px;
+      display: block;
+    }
+      .profile-photo img {
+        max-width: 120px;
+        width: auto;
+        height: auto;
+        border-radius: 6px;
+        display: block;
+      }
+
+    /* header styles */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .header .profile-photo {
+      flex: 0 0 90px;
+      width: 90px;
+    }
+    .header .profile-photo img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .header-text h1 {
+      text-align: left;
+      margin: 0 0 4px 0;
+      font-size: 24px;
+    }
+    .header-text .subtitle,
+    .header-text .contact-info {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <div class="header">
+      <div class="profile-photo">
+        <img src="profile.jpg.jpeg" alt="Profile Photo">
+      </div>
+      <div class="header-text">
+        <h1>HARITHA GANESON</h1>
+        <div class="subtitle">B.E. Electrical and Electronics Engineering</div>
+        <div class="contact-info">📞 +91 9686443638 | 📧 harithag008@gmail.com | 🔗 <a href="https://www.linkedin.com/in/haritha-ganeson-e1706328">LinkedIn Profile</a></div>
+      </div>
+    </div>
+    <hr>
+
+    <div class="content">
+      <section>
+        <h2>Career Objective</h2>
+        <p>Seeking an internship or entry-level position to apply technical knowledge in circuit design, PCB development, and embedded systems. Eager to contribute to innovative electronics projects and grow as a professional engineer.</p>
+      </section>
+
+      <section class="two-col">
+        <div>
+    <div class="profile-section">
+      <div class="profile-text">
+        <p><span class="bold-label">Degree:</span> B.E. Electrical and Electronics Engineering<br>
+        <span class="bold-label">College:</span> Sri Krishna College of Engineering and Technology<br>
+        <span class="bold-label">Career Objective:</span> Motivated EEE undergraduate with strong interest in electric vehicle technology, IoT, embedded systems, and artificial intelligence. Passionate about solving real-world engineering challenges through innovation, hands-on project development, and continuous learning.</p>
+      </div>
+    </div>
+    
+    <hr>
+    
+    <h2>Education</h2>
+    <table>
+      <tr>
+        <th>Qualification</th>
+        <th>Institute</th>
+        <th>Year</th>
+        <th>Score</th>
+      </tr>
+      <tr>
+        <td>B.E Electrical and Electronics Engineering</td>
+        <td>Sri Krishna College of Engineering and Technology</td>
+        <td>2024 - 2028</td>
+        <td><span class="score">CGPA: 8.19</span></td>
+      </tr>
+      <tr>
+        <td>Higher Secondary (12th)</td>
+        <td>Beula Matriculation and Higher Secondary School</td>
+        <td>2024</td>
+        <td>91.83%</td>
+      </tr>
+      <tr>
+        <td>SSLC (10th)</td>
+        <td>Karpaga Vinayaga Matric Hr. Sec. School</td>
+        <td>2022</td>
+        <td>95%</td>
+      </tr>
+    </table>
+    
+    <hr>
+    
+    <h2>Technical Skills</h2>
+    <ul>
+      <li><span class="bold-label">Tools:</span> KiCAD, SolidWorks, VS Code</li>
+      <li><span class="bold-label">Core Areas:</span> PCB Design & Layout, Circuit Design, Electric Vehicles, IoT, Arduino, Embedded Systems, AI Applications</li>
+      <li><span class="bold-label">Programming:</span> Python, Java, C, C++, SQL</li>
+      <li><span class="bold-label">Software:</span> Arduino IDE, GitHub, Power BI</li>
+      <li><span class="bold-label">Soft Skills:</span> Leadership, Team Collaboration, Problem Solving, Communication, Presentation</li>
+    </ul>
+    
+    <hr>
+    
+    <h2>Internship Experience</h2>
+    <h3>Intern - TNEB Sholayar dam & Mayura Factory</h3>
+    <ul>
+      <li>Gained hands-on experience in power generation and switchyard operations</li>
+      <li>Studied industrial electrical systems, motor control, and maintenance practices</li>
+      <li>Worked on PCB design, schematic capture, component placement, routing, and fabrication processes</li>
+    </ul>
+    
+    <h3>Intern - Nachie Tekneka</h3>
+    <ul>
+      <li>Gained practical experience in industrial electrical systems and automation</li>
+      <li>Worked on PCB design, schematic capture, component placement, routing, and fabrication processes</li>
+      <li>Involved in maintenance and troubleshooting of electrical equipment</li>
+    </ul>
+    
+    <hr>
+    
+    <h2>Technical Projects</h2>
+    <h3>Onion Storage Device (2025)</h3>
+    <ul>
+      <li>Designed an IoT-enabled monitoring system to reduce post-harvest losses and enhance shelf-life</li>
+      <li>Technologies: ESP32, DHT22, MQ Gas Sensor, Arduino IDE, Blink Cloud Platform</li>
+      <li>Implemented real-time environmental monitoring for optimal storage conditions</li>
+    </ul>
+    
+    <h3>Electric Kart Vehicle Development (2024-2025)</h3>
+    <ul>
+      <li>Contributed to electrical integration, subsystem design, testing and performance optimization</li>
+      <li>Assisted in battery management, wiring implementation and troubleshooting</li>
+      <li>Technologies: SolidWorks, BMS, Motor Controller, Electrical Systems</li>
+    </ul>
+    
+    <hr>
+    
+    <h2>Achievements & Recognition</h2>
+    <ul>
+      <li>Engineer's Day Expo - Second Prize</li>
+      <li>IEEE Eureka Innovation Challenge - Super 30 Shortlisted Team</li>
+      <li>Ramanujam Mathematics Competition - National Level Participant</li>
+      <li>GKDC Season 12 & 13 Participant</li>
+      <li>EKVC Season 2 & 3 Participant</li>
+    </ul>
+    
+    <hr>
+    
+    <h2>Leadership & Team Participation</h2>
+    <ul>
+      <li>Vice Captain - Team Arinna</li>
+      <li>IEEE Volunteer</li>
+      <li>NSS Volunteer</li>
+    </ul>
+    
+    <hr>
+    
+    <h2>Languages</h2>
+    <ul>
+      <li><span class="bold-label">Speak:</span> English, Tamil, Malayalam</li>
+      <li><span class="bold-label">Read & Write:</span> English, Tamil, Hindi</li>
+    </ul
